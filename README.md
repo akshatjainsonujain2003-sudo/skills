@@ -5,6 +5,7 @@ A collection of agent skills for Claude Code and other coding agents. It brings 
 - **[Design engineering skills](#design-engineering-skills)**: 7 skills by [Emil Kowalski](https://emilkowal.ski) for building better interfaces and animations.
 - **[ECC skills](#ecc-skills)**: 311 skills from [affaan-m/ECC](https://github.com/affaan-m/ECC) covering frontend, backend, testing, security, DevOps, agent workflows and more.
 - **[Build your own X](#build-your-own-x)**: a skill that finds step-by-step tutorials for re-creating technologies from scratch, from [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x).
+- **[Claude SEO](#claude-seo)**: [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo), 30 SEO skills and 20 agents, offered as a separate plugin in this repo's marketplace.
 
 ## Install
 
@@ -414,6 +415,20 @@ ECC's agents, commands, hooks, rules and MCP configs are included too; see [ECC 
 npx skills@latest add akshatjainsonujain2003-sudo/skills --skill build-your-own-x
 ```
 
+## Claude SEO
+
+[Claude SEO](https://github.com/AgriciDaniel/claude-seo) by AgriciDaniel is a full SEO toolkit: 30 skills and 20 subagents for site audits, technical SEO, content quality (E-E-A-T), schema, sitemaps, Core Web Vitals, local SEO, backlinks, GEO for AI search, ecommerce, hreflang and Google APIs, driven by `/seo` commands such as `/seo audit <url>`.
+
+It isn't copied into this repo. Its skills run Python scripts from their own plugin folder and one of them is also named `seo`, so it's listed in this repo's marketplace as a second plugin, `seo-suite`, pinned to upstream commit `f599db7` (v3.0.0). Install it on its own:
+
+```
+/plugin marketplace add akshatjainsonujain2003-sudo/skills
+/plugin install seo-suite@akshat-skills
+/seo setup
+```
+
+`/seo setup` creates its Python environment and headless browser; `/seo doctor` checks them. It needs Python 3.11 to 3.14 and Node.js on your `PATH`. Its optional extensions (DataForSEO, Firecrawl, Bing Webmaster and others) are set up from its own repo; see its [README](https://github.com/AgriciDaniel/claude-seo#readme).
+
 ## ECC agents, commands, hooks, rules and MCP configs
 
 Also imported unchanged from [affaan-m/ECC](https://github.com/affaan-m/ECC) at commit `25278e7`. Installing this repo [as a Claude Code plugin](#as-a-claude-code-plugin) sets up the agents, commands and hooks. The `npx skills` installer only installs skills; without the plugin, set those up by hand as below. Rules and MCP configs are always set up by hand.
@@ -443,4 +458,5 @@ cp -r rules/common rules/typescript ~/.claude/rules/ecc/
 
 - Design engineering skills: MIT, © 2026 Emil Kowalski. See [`LICENSE`](./LICENSE).
 - ECC skills, agents, commands, hooks, scripts, rules and MCP configs: MIT, © 2026 Affaan Mustafa. See [`skills/ECC-LICENSE`](./skills/ECC-LICENSE).
+- Claude SEO: MIT, © 2026 AgriciDaniel, in [its own repo](https://github.com/AgriciDaniel/claude-seo/blob/main/LICENSE); none of its files are in this repo.
 - Build your own X catalog: public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)), by CodeCrafters, Inc. and contributors.

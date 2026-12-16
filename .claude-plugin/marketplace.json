@@ -5,7 +5,7 @@
     "url": "https://github.com/akshatjainsonujain2003-sudo"
   },
   "metadata": {
-    "description": "Design engineering skills, ECC's skills, agents, commands and hooks, and build-your-own-x tutorials"
+    "description": "Design engineering skills, ECC's skills, agents, commands and hooks, build-your-own-x tutorials, and Claude SEO"
   },
   "plugins": [
     {
@@ -16,6 +16,33 @@
       "repository": "https://github.com/akshatjainsonujain2003-sudo/skills",
       "license": "MIT",
       "category": "workflow"
+    },
+    {
+      "name": "seo-suite",
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo",
+        "sha": "f599db7b1f4dbc3208ae0991792fc4b52181290a"
+      },
+      "description": "AgriciDaniel's Claude SEO v3.0.0: 30 SEO skills and 20 agents for technical SEO, content quality, schema, sitemaps, Core Web Vitals, local SEO, backlinks, GEO/AI search, ecommerce and Google APIs. Run /seo setup after installing.",
+      "version": "3.0.0",
+      "author": {
+        "name": "AgriciDaniel",
+        "url": "https://github.com/AgriciDaniel"
+      },
+      "homepage": "https://github.com/AgriciDaniel/claude-seo",
+      "repository": "https://github.com/AgriciDaniel/claude-seo",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": [
+        "seo",
+        "technical-seo",
+        "schema-markup",
+        "core-web-vitals",
+        "local-seo",
+        "geo",
+        "ai-search"
+      ]
     }
   ]
 }
